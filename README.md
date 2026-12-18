@@ -12,10 +12,15 @@ I build practical AI projects and I like understanding how models work under the
 
 | Project | What it does | Tech |
 |---|---|---|
+| [Tiny Language Model](https://github.com/mihirgojiya295-glitch/tiny-language-model) | Neural LM with causal self-attention and hand-derived backpropagation; 67.1% next-token accuracy, perplexity 2.47 | Python, NumPy |
+| [RAG Document Assistant](https://github.com/mihirgojiya295-glitch/rag-document-assistant) | Hybrid BM25 + TF-IDF retrieval, reranking, cited answers, abstention; Recall@3 1.00, MRR 1.00, HTTP API | Python (pure) |
+| [Agentic AI Assistant](https://github.com/mihirgojiya295-glitch/agentic-ai-assistant) | Planner/researcher/analyst/writer/critic multi-agent system with tools, guardrails, traces; 3/3 benchmark | Python (pure) |
+| [Customer Churn Prediction](https://github.com/mihirgojiya295-glitch/customer-churn-prediction) | Logistic regression, decision tree, random forest and ensemble from scratch; ROC-AUC 0.82, recall 74% | Python, NumPy, Pandas |
+| [Movie Recommendation System](https://github.com/mihirgojiya295-glitch/movie-recommendation-system) | Matrix factorisation collaborative filtering; RMSE 0.73 vs 1.24 popularity baseline, NDCG@10 evaluation, cold start | Python, NumPy, Pandas |
+| [Neural Network from Scratch](https://github.com/mihirgojiya295-glitch/neural-network-from-scratch) | MLP with hand-written backpropagation; 96.7% test accuracy on two-moons | Python, NumPy, Matplotlib |
 | [Student Performance Prediction](https://github.com/mihirgojiya295-glitch/student-performance-prediction) | Predicts a student's final score from study habits; linear regression from scratch, R² 0.81 | Python, NumPy, Pandas |
 | [Sentiment Analysis — Naive Bayes](https://github.com/mihirgojiya295-glitch/sentiment-analysis-naive-bayes) | Classifies reviews as positive/negative; Naive Bayes from scratch, 90% test accuracy | Python (pure) |
 | [AI FAQ Chatbot](https://github.com/mihirgojiya295-glitch/ai-faq-chatbot) | Answers AI/ML questions using TF-IDF + cosine similarity, no external API | Python (pure) |
-| [Neural Network from Scratch](https://github.com/mihirgojiya295-glitch/neural-network-from-scratch) | MLP with hand-written backpropagation; 96.7% test accuracy on two-moons | Python, NumPy, Matplotlib |
 
 Also built: an **AI-powered Android application** with Firebase Authentication, Firestore/Realtime Database, real-time synchronisation and secure data handling (dual-degree project in Mobile Application Development).
 
@@ -25,11 +30,11 @@ Also built: an **AI-powered Android application** with Firebase Authentication, 
 
 **Languages:** Python · Java · SQL · C/C++
 
-**AI / ML:** Neural networks · Machine learning concepts · AI fundamentals · Intelligent systems · Regression · Naive Bayes · TF-IDF / NLP basics
+**AI / ML:** Neural networks · Transformers & self-attention · Language models · RAG · Agentic AI · Machine learning · Regression & classification · Random forests · Recommender systems · Naive Bayes · TF-IDF / NLP
 
 **Mobile & Tools:** Android SDK · Android Studio · Firebase (Auth, Firestore, Realtime Database) · UI/UX design · Git & GitHub · VS Code · MySQL
 
-**Currently learning:** Data analysis with Pandas · Generative AI and LLM applications
+**Currently learning:** Generative AI and LLM applications · MLOps basics
 
 ---
 
