@@ -12,6 +12,9 @@ I build practical AI projects and I like understanding how models work under the
 
 | Project | What it does | Tech |
 |---|---|---|
+| [LLM Eval Harness](https://github.com/mihirgojiya295-glitch/llm-eval-harness) | Evaluates AI models: exact match, F1, ROUGE-L, BLEU, groundedness, regression gates; 36 cases, 14 tests | Python, NumPy, Pandas |
+| [Vector Search Engine](https://github.com/mihirgojiya295-glitch/vector-search-engine) | Embeddings, BM25 hybrid, LSH + IVF approximate search from scratch; IVF Recall@10 0.966, 4.18x speedup | Python, NumPy, Pandas |
+| [Invoice Extractor](https://github.com/mihirgojiya295-glitch/invoice-extractor) | OCR-free invoice field/line-item extraction with reconciliation; F1 1.00 on 300 held-out synthetic invoices | Python, NumPy, Pandas |
 | [Tiny Language Model](https://github.com/mihirgojiya295-glitch/tiny-language-model) | Neural LM with causal self-attention and hand-derived backpropagation; 67.1% next-token accuracy, perplexity 2.47 | Python, NumPy |
 | [RAG Document Assistant](https://github.com/mihirgojiya295-glitch/rag-document-assistant) | Hybrid BM25 + TF-IDF retrieval, reranking, cited answers, abstention; Recall@3 1.00, MRR 1.00, HTTP API | Python (pure) |
 | [Agentic AI Assistant](https://github.com/mihirgojiya295-glitch/agentic-ai-assistant) | Planner/researcher/analyst/writer/critic multi-agent system with tools, guardrails, traces; 3/3 benchmark | Python (pure) |
@@ -30,7 +33,7 @@ Also built: an **AI-powered Android application** with Firebase Authentication, 
 
 **Languages:** Python · Java · SQL · C/C++
 
-**AI / ML:** Neural networks · Transformers & self-attention · Language models · RAG · Agentic AI · Machine learning · Regression & classification · Random forests · Recommender systems · Naive Bayes · TF-IDF / NLP
+**AI / ML:** Neural networks · Transformers & self-attention · Language models · RAG · Agentic AI · Machine learning · Regression & classification · Random forests · Recommender systems · Naive Bayes · TF-IDF / NLP · LLM evaluation · Vector search · Document AI
 
 **Mobile & Tools:** Android SDK · Android Studio · Firebase (Auth, Firestore, Realtime Database) · UI/UX design · Git & GitHub · VS Code · MySQL
 
