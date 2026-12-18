@@ -12,6 +12,7 @@ I build practical AI projects and I like understanding how models work under the
 
 | Project | What it does | Tech |
 |---|---|---|
+| [Agent Milo](https://github.com/mihirgojiya295-glitch/agent-milo) | Multilingual AI agent (Hindi/English/Hinglish/Gujarati+): Q&A, writes/explains code, tools, image+video creation, memory, CLI+API; routing 14/14, 14 tests | Python (pure) |
 | [LLM Eval Harness](https://github.com/mihirgojiya295-glitch/llm-eval-harness) | Evaluates AI models: exact match, F1, ROUGE-L, BLEU, groundedness, regression gates; 36 cases, 14 tests | Python, NumPy, Pandas |
 | [Vector Search Engine](https://github.com/mihirgojiya295-glitch/vector-search-engine) | Embeddings, BM25 hybrid, LSH + IVF approximate search from scratch; IVF Recall@10 0.966, 4.18x speedup | Python, NumPy, Pandas |
 | [Invoice Extractor](https://github.com/mihirgojiya295-glitch/invoice-extractor) | OCR-free invoice field/line-item extraction with reconciliation; F1 1.00 on 300 held-out synthetic invoices | Python, NumPy, Pandas |
